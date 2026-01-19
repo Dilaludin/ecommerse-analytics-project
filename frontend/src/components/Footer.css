@@ -1,0 +1,103 @@
+.glass-footer {
+  margin-top: 80px;
+  background: rgba(2, 6, 23, 0.5);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 40px 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr; /* Forces perfect center */
+  align-items: center;
+}
+
+/* Branding */
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+}
+
+.footer-logo:hover {
+  opacity: 1;
+}
+
+.footer-dot {
+  width: 6px;
+  height: 6px;
+  background: #10b981;
+  border-radius: 50%;
+}
+
+.footer-brand-text {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* Center Copyright */
+.footer-center {
+  text-align: center;
+}
+
+.footer-copy {
+  margin: 0;
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+}
+
+.footer-copy .highlight {
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.dev-credit {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #475569;
+}
+
+/* Right Side Tag */
+.footer-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.dev-tag {
+  font-size: 10px;
+  font-weight: 700;
+  color: #475569;
+  letter-spacing: 1px;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.dev-name {
+  color: #10b981;
+  margin-left: 4px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .footer-left, .footer-center, .footer-right {
+    justify-content: center;
+    text-align: center;
+  }
+}

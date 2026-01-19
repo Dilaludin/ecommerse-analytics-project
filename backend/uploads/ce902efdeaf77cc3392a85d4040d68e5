@@ -1,0 +1,21 @@
+orderId,productId,productName,category,paymentMethod,quantity,unitPrice,totalAmount,customerId,transactionDate
+1001,P101,Wireless Mouse,Electronics,UPI,2,599,1198,C201,2025-01-05
+1002,P102,Bluetooth Headphones,Electronics,Credit Card,1,1999,1999,C202,2025-01-06
+1003,P103,Laptop Stand,Accessories,Debit Card,1,899,899,C203,2025-01-06
+1004,P104,USB-C Cable,Accessories,UPI,3,299,897,C204,2025-01-07
+1005,P105,Smart Watch,Electronics,Net Banking,1,4999,4999,C205,2025-01-07
+1006,P106,Office Chair,Furniture,Credit Card,1,7999,7999,C206,2025-01-08
+1007,P107,Desk Lamp,Furniture,UPI,2,1299,2598,C207,2025-01-08
+1008,P108,External Hard Drive,Electronics,Debit Card,1,6499,6499,C208,2025-01-09
+1009,P109,Keyboard,Electronics,UPI,1,1499,1499,C209,2025-01-09
+1010,P110,Gaming Mouse Pad,Accessories,Credit Card,2,799,1598,C210,2025-01-10
+1011,P111,Power Bank,Electronics,UPI,1,1999,1999,C211,2025-01-10
+1012,P112,Water Bottle,Lifestyle,Cash,3,499,1497,C212,2025-01-11
+1013,P113,Backpack,Lifestyle,Debit Card,1,2499,2499,C213,2025-01-11
+1014,P114,Notebook,Stationery,UPI,5,199,995,C214,2025-01-12
+1015,P115,Pen Set,Stationery,Cash,2,349,698,C215,2025-01-12
+1016,P116,Printer,Electronics,Credit Card,1,10999,10999,C216,2025-01-13
+1017,P117,Router,Electronics,UPI,1,2999,2999,C217,2025-01-13
+1018,P118,Monitor,Electronics,Debit Card,1,12999,12999,C218,2025-01-14
+1019,P119,Tablet,Electronics,Net Banking,1,18999,18999,C219,2025-01-14
+1020,P120,Mobile Stand,Accessories,UPI,2,399,798,C220,2025-01-15

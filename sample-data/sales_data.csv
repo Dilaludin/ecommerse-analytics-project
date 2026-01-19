@@ -1,0 +1,4 @@
+orderId,productId,productName,category,paymentMethod,quantity,unitPrice,totalAmount,customerId,transactionDate
+ORD1,P01,Mobile,Electronics,UPI,1,12000,12000,C01,2025-01-01
+ORD2,P02,Shoes,Fashion,CARD,2,2500,5000,C02,2025-01-02
+ORD3,P03,Laptop,Electronics,NETBANKING,1,55000,55000,C01,2025-02-01
